@@ -1,0 +1,13 @@
+{
+  "mode": "built-in image_gen edit; style transfer and background extraction",
+  "source_size": [
+    1254,
+    1254
+  ],
+  "exports": [
+    1024,
+    512
+  ],
+  "alpha_preserved": true,
+  "original_vector_master_modified": false
+}

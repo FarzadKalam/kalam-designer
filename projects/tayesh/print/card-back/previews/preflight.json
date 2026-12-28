@@ -1,0 +1,186 @@
+{
+  "trim_mm": [
+    90,
+    60
+  ],
+  "bleed_mm": 5,
+  "safe_mm": 4,
+  "pdf_scale": 1,
+  "images": [
+    {
+      "layer": "back-artwork",
+      "source": "assets/back-art.jpg",
+      "pixels": [
+        1248,
+        832
+      ],
+      "effective_ppi": 301.89
+    },
+    {
+      "layer": "border-frame",
+      "source": "assets/border-frame.svg",
+      "type": "vector"
+    },
+    {
+      "layer": "services-banner-bg",
+      "source": "assets/red-banner.svg",
+      "type": "vector"
+    },
+    {
+      "layer": "phone-icon-1",
+      "source": "assets/icon-phone.svg",
+      "type": "vector"
+    },
+    {
+      "layer": "phone-icon-2",
+      "source": "assets/icon-phone.svg",
+      "type": "vector"
+    },
+    {
+      "layer": "instagram-icon",
+      "source": "assets/icon-instagram.svg",
+      "type": "vector"
+    },
+    {
+      "layer": "address-icon",
+      "source": "assets/icon-pin.svg",
+      "type": "vector"
+    }
+  ],
+  "typography": [
+    {
+      "layer": "services-banner-title",
+      "font": "Estedad.ttf",
+      "align": "right",
+      "dir": "rtl",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 5.0,
+      "font_size_mm": 3.0,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    },
+    {
+      "layer": "service-1",
+      "font": "Vazirmatn.ttf",
+      "align": "right",
+      "dir": "rtl",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 4.3,
+      "font_size_mm": 2.58,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    },
+    {
+      "layer": "service-2",
+      "font": "Vazirmatn.ttf",
+      "align": "right",
+      "dir": "rtl",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 4.3,
+      "font_size_mm": 2.58,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    },
+    {
+      "layer": "service-3",
+      "font": "Vazirmatn.ttf",
+      "align": "right",
+      "dir": "rtl",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 4.3,
+      "font_size_mm": 2.58,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    },
+    {
+      "layer": "phone-1",
+      "font": "Vazirmatn.ttf",
+      "align": "right",
+      "dir": "ltr",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 3.85,
+      "font_size_mm": 2.31,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    },
+    {
+      "layer": "phone-2",
+      "font": "Vazirmatn.ttf",
+      "align": "right",
+      "dir": "ltr",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 3.85,
+      "font_size_mm": 2.31,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    },
+    {
+      "layer": "instagram-handle",
+      "font": "Estedad.ttf",
+      "align": "right",
+      "dir": "ltr",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 3.05,
+      "font_size_mm": 1.83,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    },
+    {
+      "layer": "address-text",
+      "font": "Vazirmatn.ttf",
+      "align": "right",
+      "dir": "rtl",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 2.75,
+      "font_size_mm": 1.65,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    }
+  ],
+  "blend_layers": [],
+  "design_review": [],
+  "errors": [],
+  "pdf": {
+    "trim_mm": [
+      90.0,
+      60.0
+    ],
+    "bleed_mm": [
+      100.0,
+      70.0
+    ],
+    "media_mm": [
+      100.0,
+      70.0
+    ],
+    "embedded_font_count": 4,
+    "raster_color_spaces": [
+      "/DeviceRGB"
+    ]
+  },
+  "artifact": "artwork.pdf"
+}

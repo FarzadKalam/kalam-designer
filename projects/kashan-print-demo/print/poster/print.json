@@ -1,0 +1,11 @@
+{
+  "format": "poster",
+  "process": "offset",
+  "trim_mm": [148, 210],
+  "bleed_mm": 3,
+  "safe_mm": 6,
+  "minimum_image_ppi": 300,
+  "tiff_ppi": null,
+  "pdf_scale": 1,
+  "icc": null
+}

@@ -1,0 +1,153 @@
+{
+  "trim_mm": [
+    90,
+    60
+  ],
+  "bleed_mm": 5,
+  "safe_mm": 4,
+  "pdf_scale": 1,
+  "images": [
+    {
+      "layer": "front-artwork",
+      "source": "assets/front-art.jpg",
+      "pixels": [
+        1248,
+        832
+      ],
+      "effective_ppi": 301.89
+    },
+    {
+      "layer": "border-frame",
+      "source": "assets/border-frame.svg",
+      "type": "vector"
+    },
+    {
+      "layer": "icon-speaker",
+      "source": "assets/icon-speaker.svg",
+      "type": "vector"
+    },
+    {
+      "layer": "icon-headlight",
+      "source": "assets/icon-headlight.svg",
+      "type": "vector"
+    },
+    {
+      "layer": "icon-battery",
+      "source": "assets/icon-battery.svg",
+      "type": "vector"
+    },
+    {
+      "layer": "icon-tools",
+      "source": "assets/icon-tools.svg",
+      "type": "vector"
+    },
+    {
+      "layer": "bottom-phone-icon",
+      "source": "assets/icon-phone.svg",
+      "type": "vector"
+    },
+    {
+      "layer": "bottom-pin-icon",
+      "source": "assets/icon-pin.svg",
+      "type": "vector"
+    }
+  ],
+  "typography": [
+    {
+      "layer": "subtitle",
+      "font": "Estedad.ttf",
+      "align": "center",
+      "dir": "ltr",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 2.65,
+      "font_size_mm": 1.59,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    },
+    {
+      "layer": "label-speaker",
+      "font": "Estedad.ttf",
+      "align": "center",
+      "dir": "ltr",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 2.2,
+      "font_size_mm": 1.32,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    },
+    {
+      "layer": "label-headlight",
+      "font": "Estedad.ttf",
+      "align": "center",
+      "dir": "ltr",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 2.2,
+      "font_size_mm": 1.32,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    },
+    {
+      "layer": "label-battery",
+      "font": "Estedad.ttf",
+      "align": "center",
+      "dir": "ltr",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 2.2,
+      "font_size_mm": 1.32,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    },
+    {
+      "layer": "label-tools",
+      "font": "Estedad.ttf",
+      "align": "center",
+      "dir": "ltr",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 2.2,
+      "font_size_mm": 1.32,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    }
+  ],
+  "blend_layers": [],
+  "design_review": [],
+  "errors": [],
+  "pdf": {
+    "trim_mm": [
+      90.0,
+      60.0
+    ],
+    "bleed_mm": [
+      100.0,
+      70.0
+    ],
+    "media_mm": [
+      100.0,
+      70.0
+    ],
+    "embedded_font_count": 2,
+    "variant": "PDF/X-4",
+    "icc": "Artifex CMYK SWOP Profile",
+    "raster_color_spaces": [
+      "/DeviceCMYK"
+    ]
+  },
+  "proof": true,
+  "icc": "Artifex CMYK SWOP Profile",
+  "artifact": "card-front-proof.pdf"
+}

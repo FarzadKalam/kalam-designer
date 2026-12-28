@@ -1,0 +1,39 @@
+{
+  "trim_mm": [
+    3000,
+    1000
+  ],
+  "bleed_mm": 0,
+  "safe_mm": 45,
+  "pdf_scale": 1,
+  "images": [
+    {
+      "layer": "studio-light",
+      "source": "assets/studio-light.png",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "effective_ppi": 23.65
+    },
+    {
+      "layer": "equipment",
+      "source": "assets/fixtures-cutout.png",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "effective_ppi": 29.96
+    },
+    {
+      "layer": "map-pin",
+      "source": "assets/metal-pin.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "effective_ppi": 370.37
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,14 @@
+{
+  "format": "billboard",
+  "process": "ecosolvent",
+  "trim_mm": [
+    8000,
+    4000
+  ],
+  "bleed_mm": 0,
+  "safe_mm": 150,
+  "minimum_image_ppi": 9.5,
+  "tiff_ppi": 30,
+  "pdf_scale": 10,
+  "icc": null
+}

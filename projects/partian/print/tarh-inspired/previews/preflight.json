@@ -1,0 +1,95 @@
+{
+  "trim_mm": [
+    3000,
+    1000
+  ],
+  "bleed_mm": 0,
+  "safe_mm": 35,
+  "pdf_scale": 1,
+  "images": [
+    {
+      "layer": "equipment",
+      "source": "assets/equipment.png",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "effective_ppi": 32.92
+    }
+  ],
+  "typography": [
+    {
+      "layer": "category",
+      "font": "MorabbaVF.ttf",
+      "align": "center",
+      "dir": "rtl",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 10,
+      "font_size_mm": 100.0,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    },
+    {
+      "layer": "brand",
+      "font": "MorabbaVF.ttf",
+      "align": "center",
+      "dir": "rtl",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 18,
+      "font_size_mm": 180.0,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    },
+    {
+      "layer": "services",
+      "font": "IRANYekanXVFaNumVF.ttf",
+      "align": "center",
+      "dir": "rtl",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 6.6,
+      "font_size_mm": 66.0,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    },
+    {
+      "layer": "manager",
+      "font": "IRANYekanXVFaNumVF.ttf",
+      "align": "center",
+      "dir": "rtl",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 4.8,
+      "font_size_mm": 48.0,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    },
+    {
+      "layer": "address",
+      "font": "IRANYekanXVFaNumVF.ttf",
+      "align": "center",
+      "dir": "rtl",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 5.5,
+      "font_size_mm": 55.0,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    }
+  ],
+  "blend_layers": [],
+  "design_review": [],
+  "errors": []
+}

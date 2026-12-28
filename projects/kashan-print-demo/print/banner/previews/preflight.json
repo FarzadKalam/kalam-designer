@@ -1,0 +1,40 @@
+{
+  "trim_mm": [
+    1500,
+    750
+  ],
+  "bleed_mm": 15,
+  "safe_mm": 50,
+  "pdf_scale": 1,
+  "images": [
+    {
+      "layer": "hero",
+      "source": "assets/kashan-generated.png",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "effective_ppi": 70.3
+    }
+  ],
+  "errors": [],
+  "pdf": {
+    "trim_mm": [
+      1500.0,
+      750.0
+    ],
+    "bleed_mm": [
+      1530.0,
+      780.0
+    ],
+    "media_mm": [
+      1530.0,
+      780.0
+    ],
+    "embedded_font_count": 3,
+    "raster_color_spaces": [
+      "/DeviceRGB"
+    ]
+  },
+  "artifact": "artwork.pdf"
+}

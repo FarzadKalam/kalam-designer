@@ -1,0 +1,29 @@
+{
+  "symbol_geometry_exactly_matches_approved": true,
+  "svg_masters_have_no_live_text_or_rasters": true,
+  "transparent_pngs_checked": 14,
+  "web_manifest_assets_checked": true,
+  "favicon_ico_sizes_checked": [
+    16,
+    32,
+    48
+  ],
+  "png_files": [
+    "taze-system-horizontal-black-1600.png",
+    "taze-system-horizontal-color-1600.png",
+    "taze-system-horizontal-white-1600.png",
+    "taze-system-stacked-black-1200.png",
+    "taze-system-stacked-color-1200.png",
+    "taze-system-stacked-white-1200.png",
+    "taze-system-symbol-1024.png",
+    "taze-system-symbol-2048.png",
+    "taze-system-symbol-512.png",
+    "taze-system-symbol-black-1024.png",
+    "taze-system-symbol-burgundy-1024.png",
+    "taze-system-symbol-ink-1024.png",
+    "taze-system-symbol-white-1024.png",
+    "taze-system-wordmark-1600.png"
+  ],
+  "brand_guide_pdf_pages": 1,
+  "font_outline_audit_notes": "Manrope glyph angles and outline complexity are expected; no symbol geometry changed."
+}

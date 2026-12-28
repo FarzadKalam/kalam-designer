@@ -1,0 +1,16 @@
+{
+  "background": "#171429",
+  "layers": [
+    {"id":"identity-band","type":"rect","box":[0,0,100,27],"color":"#F1E8DF"},
+    {"id":"identity-rule","type":"rect","box":[0,27,100,0.55],"color":"#F578C1"},
+    {"id":"agency-identity","type":"text","text":"آژانس تبلیغاتی کلام شهر","box":[24,5.5,71,18],"size":13.3,"line_height":1.18,"weight":850,"color":"#231831","font":"bundled/Estedad.ttf","align":"right","dir":"rtl"},
+    {"id":"brand-mark","type":"image","box":[5,5,10,17],"src":"assets/kalam-shahr-mark.png","fit":"contain"},
+    {"id":"neon-city","type":"image","box":[10,28,33,66],"src":"assets/neon-city.png","fit":"contain"},
+    {"id":"bubble-accent","type":"text","text":"…","box":[17,40.5,19,12],"size":9,"line_height":1.2,"weight":780,"color":"#FCCAE7","font":"bundled/Estedad.ttf","align":"center","dir":"rtl"},
+    {"id":"slogan","type":"text","text":"شهر از تو می‌گوید…","box":[45,43,50,16],"size":11.6,"line_height":1.22,"weight":680,"color":"#FFF0DF","font":"bundled/NotoNaskhArabic.ttf","align":"right","dir":"rtl"},
+    {"id":"services","type":"text","text":"تبلیغاتی مجازی، چاپی، محیطی","box":[45,67,50,10],"size":6.1,"line_height":1.2,"weight":600,"color":"#C5EDFF","font":"bundled/Estedad.ttf","align":"right","dir":"rtl"},
+    {"id":"contact-line","type":"rect","box":[45,82,50,0.33],"color":"#746684"},
+    {"id":"website","type":"text","text":"kalam-shahr.ir","box":[45,87,23,7.5],"size":5.1,"line_height":1.2,"weight":630,"color":"#FFF0DF","font":"bundled/Vazirmatn.ttf","align":"left","dir":"ltr"},
+    {"id":"phone","type":"text","text":"051-91010836","box":[71,87,24,7.5],"size":5.1,"line_height":1.2,"weight":630,"color":"#FFF0DF","font":"bundled/Vazirmatn.ttf","align":"right","dir":"ltr"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "background": "#F2E9D7",
+  "layers": [
+    {"id":"eyebrow","type":"text","box":[10,7.2,80,5],"text":"نمایشگاه تصویر و سفال","size":2.6,"weight":650,"color":"#27695B"},
+    {"id":"top-rule","type":"rect","box":[10,12.8,80,0.18],"color":"#8C967F"},
+    {"id":"headline","type":"text","box":[8,15.4,82,17],"text":"از خاک تا نقش","size":9.1,"weight":900,"color":"#102B29"},
+    {"id":"deck","type":"text","box":[10,28.4,80,5],"text":"روایتی از کاشی‌نگاری کاشان","size":3.35,"weight":500,"color":"#155B50"},
+    {"id":"hero","type":"image","box":[10,36,80,37.59],"src":"assets/kashan-generated.png","fit":"cover"},
+    {"id":"caption","type":"text","box":[10,75,80,4.4],"text":"بازآفرینی تصویری با الهام از کاشی ستاره‌ای کاشان","size":2.1,"weight":400,"color":"#405B51"},
+    {"id":"bottom-rule","type":"rect","box":[10,81.5,80,0.18],"color":"#8C967F"},
+    {"id":"date","type":"text","box":[10,84,80,6],"text":"۱۵ تا ۲۹ آذر ۱۴۰۵","size":4.1,"weight":800,"color":"#102B29"},
+    {"id":"venue","type":"text","box":[10,91,80,4.5],"text":"کاشان  ·  خانهٔ هنر","size":2.7,"weight":500,"color":"#27695B"}
+  ]
+}

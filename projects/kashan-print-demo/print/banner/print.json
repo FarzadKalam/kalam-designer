@@ -1,0 +1,11 @@
+{
+  "format": "banner",
+  "process": "ecosolvent",
+  "trim_mm": [1500, 750],
+  "bleed_mm": 15,
+  "safe_mm": 50,
+  "minimum_image_ppi": 70,
+  "tiff_ppi": 70,
+  "pdf_scale": 1,
+  "icc": null
+}

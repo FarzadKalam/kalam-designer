@@ -1,0 +1,135 @@
+{
+  "background": "#FFFFFF",
+  "layers": [
+    {
+      "id": "photo-underlay",
+      "type": "rect",
+      "box": [
+        0,
+        0,
+        43.2,
+        100
+      ],
+      "color": "#CA122B"
+    },
+    {
+      "id": "equipment-photo",
+      "type": "image",
+      "box": [
+        0,
+        0,
+        43.2,
+        100
+      ],
+      "src": "assets/retail-fixtures.png",
+      "fit": "cover"
+    },
+    {
+      "id": "title-accent",
+      "type": "rect",
+      "box": [
+        91,
+        12.4,
+        5.3,
+        1.04
+      ],
+      "color": "#CF142B"
+    },
+    {
+      "id": "category",
+      "type": "text",
+      "box": [
+        45.25,
+        17.1,
+        51.05,
+        24
+      ],
+      "text": "تجهیزات فروشگاهی",
+      "size": 18.45,
+      "weight": 900,
+      "line_height": 1.2,
+      "color": "#101010"
+    },
+    {
+      "id": "brand",
+      "type": "text",
+      "box": [
+        76,
+        40.2,
+        20.3,
+        22.4
+      ],
+      "text": "پارتیان",
+      "size": 15.6,
+      "weight": 900,
+      "line_height": 1.22,
+      "color": "#CF142B"
+    },
+    {
+      "id": "services-rule",
+      "type": "rect",
+      "box": [
+        78.2,
+        46.5,
+        0.095,
+        9.6
+      ],
+      "color": "#CF142B"
+    },
+    {
+      "id": "services",
+      "type": "text",
+      "box": [
+        49.575,
+        46,
+        25.3,
+        14.1
+      ],
+      "text": "قفسه، رگال، شلف",
+      "size": 8.3,
+      "weight": 690,
+      "line_height": 1.25,
+      "color": "#101010"
+    },
+    {
+      "id": "footer-rule",
+      "type": "rect",
+      "box": [
+        47.25,
+        75.3,
+        49.05,
+        0.3
+      ],
+      "color": "#101010"
+    },
+    {
+      "id": "address",
+      "type": "text",
+      "box": [
+        64.3,
+        80,
+        32,
+        11.7
+      ],
+      "text": "گلبهار، انتهای برونسی ۱۵",
+      "size": 6.85,
+      "weight": 750,
+      "color": "#101010"
+    },
+    {
+      "id": "manager",
+      "type": "text",
+      "box": [
+        47.25,
+        80.65,
+        17,
+        10.8
+      ],
+      "text": "مدیریت: نبی زاده",
+      "size": 5.8,
+      "weight": 590,
+      "align": "left",
+      "color": "#101010"
+    }
+  ]
+}

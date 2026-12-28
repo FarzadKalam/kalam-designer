@@ -1,0 +1,11 @@
+{
+  "format": "flyer",
+  "process": "offset",
+  "trim_mm": [90, 60],
+  "bleed_mm": 5,
+  "safe_mm": 4,
+  "minimum_image_ppi": 300,
+  "tiff_ppi": 300,
+  "pdf_scale": 1,
+  "icc": "../../../../.printkit-local/proof-cmyk.icc"
+}

@@ -1,0 +1,46 @@
+{
+  "brand": "TAZE SYSTEM",
+  "tagline": "Integrated Business Software",
+  "brief": "An integrated business platform for CRM, sales, accounting, projects and people.",
+  "adjectives": [
+    "coordinated",
+    "confident",
+    "clear"
+  ],
+  "industry": "saas",
+  "mockups": [
+    "website",
+    "favicon-tab",
+    "app-icon",
+    "social",
+    "business-card",
+    "sticker"
+  ],
+  "nav": [
+    "Platform",
+    "Solutions",
+    "Pricing"
+  ],
+  "brand_color": "#F82377",
+  "tile_color": "#F82377",
+  "greyscale": false,
+  "final": true,
+  "concepts": [
+    {
+      "name": "F01 / Approved master",
+      "symbol": "../svg/taze-system-symbol.svg",
+      "lockup": "../svg/taze-system-horizontal-color.svg",
+      "stacked": "../svg/taze-system-stacked-color.svg",
+      "symbol_on_tile": "../svg/taze-system-symbol-white.svg",
+      "symbol_on_dark": "../svg/taze-system-symbol-white.svg",
+      "lockup_on_dark": "../svg/taze-system-horizontal-white.svg",
+      "stacked_on_tile": "../svg/taze-system-stacked-white.svg",
+      "idea": "Three curved arrows express the coordinated movement of one integrated system.",
+      "rationale": [
+        "The approved F01 geometry is preserved.",
+        "Flat, scalable paths work in monochrome and in the existing Taze Rose palette."
+      ]
+    }
+  ],
+  "recommendation": "Final artwork as selected by the client."
+}

@@ -1,0 +1,112 @@
+{
+  "background": {
+    "type": "radial",
+    "center": [23, 46],
+    "stops": [[0, "#172045"], [36, "#151831"], [68, "#100E24"], [100, "#090C1B"]]
+  },
+  "layers": [
+    {
+      "id": "neon-city",
+      "type": "image",
+      "box": [4.75, 10, 40, 80],
+      "src": "assets/neon-city.png",
+      "fit": "contain"
+    },
+    {
+      "id": "brand-mark",
+      "type": "image",
+      "box": [18, 20, 13.5, 27],
+      "src": "assets/kalam-shahr-mark.png",
+      "fit": "contain"
+    },
+    {
+      "id": "agency-category",
+      "type": "text",
+      "text": "آژانس تبلیغاتی",
+      "box": [49, 8.5, 45.5, 11],
+      "size": 9,
+      "line_height": 1.15,
+      "weight": 780,
+      "color": "#91E9FF"
+    },
+    {
+      "id": "headline-first-line",
+      "type": "text",
+      "text": "شهر از تو",
+      "box": [46.5, 18.2, 48, 21.7],
+      "size": 20,
+      "line_height": 1.08,
+      "weight": 900,
+      "color": "#FFFFFF"
+    },
+    {
+      "id": "headline-second-line",
+      "type": "text",
+      "text": "می گوید...",
+      "box": [46.5, 41.8, 48, 21.5],
+      "size": 19.8,
+      "line_height": 1.08,
+      "weight": 900,
+      "color": "#FFD9F4"
+    },
+    {
+      "id": "agency-name",
+      "type": "text",
+      "text": "کلام شهر",
+      "box": [49, 63, 45.5, 13.3],
+      "size": 11.5,
+      "line_height": 1.15,
+      "weight": 850,
+      "color": "#FFFFFF"
+    },
+    {
+      "id": "services",
+      "type": "text",
+      "text": "تبلیغاتی مجازی، چاپی، محیطی",
+      "box": [49, 75.75, 45.5, 8.4],
+      "size": 6.3,
+      "line_height": 1.2,
+      "weight": 650,
+      "color": "#DCDBEA"
+    },
+    {
+      "id": "contact-bar",
+      "type": "rect",
+      "box": [0, 86.5, 100, 13.5],
+      "color": "#080D1F"
+    },
+    {
+      "id": "contact-rule",
+      "type": "rect",
+      "box": [4.75, 86.5, 89.75, 0.33],
+      "fill": {
+        "type": "linear",
+        "angle": 90,
+        "stops": [[0, "#49DFFF"], [50, "#584D82"], [100, "#FF68C9"]]
+      }
+    },
+    {
+      "id": "website",
+      "type": "text",
+      "text": "kalam-shahr.ir",
+      "box": [4.75, 88.2, 37, 8],
+      "size": 7.5,
+      "line_height": 1.06,
+      "weight": 780,
+      "color": "#FFFFFF",
+      "dir": "ltr",
+      "align": "left"
+    },
+    {
+      "id": "phone",
+      "type": "text",
+      "text": "051-91010836",
+      "box": [56, 88.15, 38.5, 8.1],
+      "size": 7.5,
+      "line_height": 1.06,
+      "weight": 780,
+      "color": "#FFFFFF",
+      "dir": "ltr"
+    }
+  ]
+}

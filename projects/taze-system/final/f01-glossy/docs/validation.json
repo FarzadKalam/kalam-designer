@@ -1,0 +1,8 @@
+{
+  "approved_F01_front_face_geometry_preserved": true,
+  "raster_exports_verified": 16,
+  "square_icons_opaque_RGB_sRGB": true,
+  "rounded_and_logo_exports_transparent_RGBA_sRGB": true,
+  "no_live_fonts_or_embedded_rasters_in_svg": true,
+  "rendering": "Native SVG gradients, lighting, bevel and shadows; Chrome raster export"
+}

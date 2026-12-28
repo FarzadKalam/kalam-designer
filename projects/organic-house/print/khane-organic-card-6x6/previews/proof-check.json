@@ -1,0 +1,232 @@
+{
+  "front": {
+    "trim_mm": [
+      60,
+      60
+    ],
+    "bleed_mm": 3,
+    "safe_mm": 4,
+    "pdf_scale": 1,
+    "images": [
+      {
+        "layer": "wood",
+        "source": "assets/rustic-wood-planks.png",
+        "pixels": [
+          1024,
+          1024
+        ],
+        "effective_ppi": 394.08
+      },
+      {
+        "layer": "spices",
+        "source": "assets/spice-l-cluster.png",
+        "pixels": [
+          1024,
+          1024
+        ],
+        "effective_ppi": 408.96
+      }
+    ],
+    "typography": [
+      {
+        "layer": "shop-type",
+        "font": "MorabbaVF.ttf",
+        "align": "right",
+        "dir": "rtl",
+        "explicit_font": true,
+        "explicit_align": true,
+        "size_percent": 9.4,
+        "font_size_mm": 5.64,
+        "rotate": 0,
+        "skew_x": 0,
+        "mask": null,
+        "color_overlay": null
+      },
+      {
+        "layer": "shop-name",
+        "font": "MorabbaVF.ttf",
+        "align": "right",
+        "dir": "rtl",
+        "explicit_font": true,
+        "explicit_align": true,
+        "size_percent": 13.6,
+        "font_size_mm": 8.16,
+        "rotate": 0,
+        "skew_x": 0,
+        "mask": null,
+        "color_overlay": null
+      }
+    ],
+    "design_review": [],
+    "errors": [],
+    "pdf": {
+      "trim_mm": [
+        60.0,
+        60.0
+      ],
+      "bleed_mm": [
+        66.0,
+        66.0
+      ],
+      "media_mm": [
+        66.0,
+        66.0
+      ],
+      "embedded_font_count": 2,
+      "variant": "PDF/X-4",
+      "icc": "Artifex CMYK SWOP Profile",
+      "raster_color_spaces": [
+        "/DeviceCMYK",
+        "/DeviceCMYK"
+      ]
+    }
+  },
+  "back": {
+    "trim_mm": [
+      60,
+      60
+    ],
+    "bleed_mm": 3,
+    "safe_mm": 4,
+    "pdf_scale": 1,
+    "images": [
+      {
+        "layer": "wood",
+        "source": "assets/rustic-wood-planks.png",
+        "pixels": [
+          1024,
+          1024
+        ],
+        "effective_ppi": 394.08
+      },
+      {
+        "layer": "qr",
+        "source": "assets/instagram-qr.png",
+        "pixels": [
+          526,
+          534
+        ],
+        "effective_ppi": 706.44
+      },
+      {
+        "layer": "phone-icon",
+        "source": "assets/phone.svg",
+        "type": "vector"
+      },
+      {
+        "layer": "instagram-icon",
+        "source": "assets/instagram.svg",
+        "type": "vector"
+      }
+    ],
+    "typography": [
+      {
+        "layer": "manager",
+        "font": "MorabbaVF.ttf",
+        "align": "center",
+        "dir": "rtl",
+        "explicit_font": true,
+        "explicit_align": true,
+        "size_percent": 5.3,
+        "font_size_mm": 3.18,
+        "rotate": 0,
+        "skew_x": 0,
+        "mask": null,
+        "color_overlay": null
+      },
+      {
+        "layer": "services",
+        "font": "Vazirmatn.ttf",
+        "align": "center",
+        "dir": "rtl",
+        "explicit_font": true,
+        "explicit_align": true,
+        "size_percent": 4.3,
+        "font_size_mm": 2.58,
+        "rotate": 0,
+        "skew_x": 0,
+        "mask": null,
+        "color_overlay": null
+      },
+      {
+        "layer": "grinding-service",
+        "font": "Vazirmatn.ttf",
+        "align": "center",
+        "dir": "rtl",
+        "explicit_font": true,
+        "explicit_align": true,
+        "size_percent": 4.65,
+        "font_size_mm": 2.79,
+        "rotate": 0,
+        "skew_x": 0,
+        "mask": null,
+        "color_overlay": null
+      },
+      {
+        "layer": "phone-first",
+        "font": "Vazirmatn.ttf",
+        "align": "left",
+        "dir": "ltr",
+        "explicit_font": true,
+        "explicit_align": true,
+        "size_percent": 4.9,
+        "font_size_mm": 2.94,
+        "rotate": 0,
+        "skew_x": 0,
+        "mask": null,
+        "color_overlay": null
+      },
+      {
+        "layer": "phone-second",
+        "font": "Vazirmatn.ttf",
+        "align": "left",
+        "dir": "ltr",
+        "explicit_font": true,
+        "explicit_align": true,
+        "size_percent": 4.9,
+        "font_size_mm": 2.94,
+        "rotate": 0,
+        "skew_x": 0,
+        "mask": null,
+        "color_overlay": null
+      },
+      {
+        "layer": "instagram-id",
+        "font": "Vazirmatn.ttf",
+        "align": "left",
+        "dir": "ltr",
+        "explicit_font": true,
+        "explicit_align": true,
+        "size_percent": 4.85,
+        "font_size_mm": 2.91,
+        "rotate": 0,
+        "skew_x": 0,
+        "mask": null,
+        "color_overlay": null
+      }
+    ],
+    "design_review": [],
+    "errors": [],
+    "pdf": {
+      "trim_mm": [
+        60.0,
+        60.0
+      ],
+      "bleed_mm": [
+        66.0,
+        66.0
+      ],
+      "media_mm": [
+        66.0,
+        66.0
+      ],
+      "embedded_font_count": 5,
+      "variant": "PDF/X-4",
+      "icc": "Artifex CMYK SWOP Profile",
+      "raster_color_spaces": [
+        "/DeviceCMYK",
+        "/DeviceCMYK"
+      ]
+    }
+  }
+}

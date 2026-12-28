@@ -1,0 +1,174 @@
+{
+  "background": "#141210",
+  "layers": [
+    {
+      "id": "back-artwork",
+      "type": "image",
+      "src": "assets/back-art.jpg",
+      "box": [-5.56, -8.33, 111.12, 116.67],
+      "fit": "cover"
+    },
+    {
+      "id": "border-frame",
+      "type": "image",
+      "src": "assets/border-frame.svg",
+      "box": [2.2, 3.3, 95.6, 93.4],
+      "fit": "contain"
+    },
+    {
+      "id": "services-banner-bg",
+      "type": "image",
+      "src": "assets/red-banner.svg",
+      "box": [63.5, 8.5, 34.0, 10.5],
+      "fit": "contain"
+    },
+    {
+      "id": "services-banner-title",
+      "type": "text",
+      "text": "خدمات ما:",
+      "box": [65.5, 10.3, 27.0, 7.2],
+      "size": 5.0,
+      "color": "#F3EBDC",
+      "weight": 800,
+      "dir": "rtl",
+      "align": "right",
+      "font": "bundled/Estedad.ttf"
+    },
+    {
+      "id": "bullet-1",
+      "type": "ellipse",
+      "box": [91.2, 27.2, 1.5, 2.25],
+      "color": "#C82323"
+    },
+    {
+      "id": "service-1",
+      "type": "text",
+      "text": "پولیش و سرامیک",
+      "box": [46.0, 25.0, 44.0, 7.0],
+      "size": 4.3,
+      "color": "#F0E8D8",
+      "weight": 600,
+      "dir": "rtl",
+      "align": "right",
+      "font": "bundled/Vazirmatn.ttf"
+    },
+    {
+      "id": "bullet-2",
+      "type": "ellipse",
+      "box": [91.2, 37.7, 1.5, 2.25],
+      "color": "#C82323"
+    },
+    {
+      "id": "service-2",
+      "type": "text",
+      "text": "موتورشویی تخصصی با بخار",
+      "box": [46.0, 35.5, 44.0, 7.0],
+      "size": 4.3,
+      "color": "#F0E8D8",
+      "weight": 600,
+      "dir": "rtl",
+      "align": "right",
+      "font": "bundled/Vazirmatn.ttf"
+    },
+    {
+      "id": "bullet-3",
+      "type": "ellipse",
+      "box": [91.2, 48.2, 1.5, 2.25],
+      "color": "#C82323"
+    },
+    {
+      "id": "service-3",
+      "type": "text",
+      "text": "صفرشویی VIP",
+      "box": [46.0, 46.0, 44.0, 7.0],
+      "size": 4.3,
+      "color": "#F0E8D8",
+      "weight": 600,
+      "dir": "rtl",
+      "align": "right",
+      "font": "bundled/Vazirmatn.ttf"
+    },
+    {
+      "id": "contact-divider",
+      "type": "rect",
+      "box": [47.5, 62.0, 45.5, 0.35],
+      "color": "#8C8375"
+    },
+    {
+      "id": "phone-icon-1",
+      "type": "image",
+      "src": "assets/icon-phone.svg",
+      "box": [89.8, 68.0, 3.4, 5.1],
+      "fit": "contain"
+    },
+    {
+      "id": "phone-1",
+      "type": "text",
+      "text": "09157606145",
+      "box": [70.0, 67.5, 18.8, 6.5],
+      "size": 3.85,
+      "color": "#F0E8D8",
+      "weight": 700,
+      "dir": "ltr",
+      "align": "right",
+      "font": "bundled/Vazirmatn.ttf"
+    },
+    {
+      "id": "phone-icon-2",
+      "type": "image",
+      "src": "assets/icon-phone.svg",
+      "box": [89.8, 78.5, 3.4, 5.1],
+      "fit": "contain"
+    },
+    {
+      "id": "phone-2",
+      "type": "text",
+      "text": "09299273403",
+      "box": [70.0, 78.0, 18.8, 6.5],
+      "size": 3.85,
+      "color": "#F0E8D8",
+      "weight": 700,
+      "dir": "ltr",
+      "align": "right",
+      "font": "bundled/Vazirmatn.ttf"
+    },
+    {
+      "id": "instagram-icon",
+      "type": "image",
+      "src": "assets/icon-instagram.svg",
+      "box": [65.2, 68.0, 3.4, 5.1],
+      "fit": "contain"
+    },
+    {
+      "id": "instagram-handle",
+      "type": "text",
+      "text": "Miss.detweiler",
+      "box": [46.5, 68.0, 17.8, 6.0],
+      "size": 3.05,
+      "color": "#F0E8D8",
+      "weight": 600,
+      "dir": "ltr",
+      "align": "right",
+      "font": "bundled/Estedad.ttf"
+    },
+    {
+      "id": "address-icon",
+      "type": "image",
+      "src": "assets/icon-pin.svg",
+      "box": [65.2, 78.5, 3.4, 5.1],
+      "fit": "contain"
+    },
+    {
+      "id": "address-text",
+      "type": "text",
+      "text": "گلبهار، خیابان کمال‌الملک",
+      "box": [43.5, 78.5, 20.8, 6.5],
+      "size": 2.75,
+      "color": "#F0E8D8",
+      "weight": 600,
+      "dir": "rtl",
+      "align": "right",
+      "font": "bundled/Vazirmatn.ttf"
+    }
+  ]
+}

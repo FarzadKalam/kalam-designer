@@ -1,0 +1,170 @@
+{
+  "background": "#09101D",
+  "layers": [
+    {
+      "id": "crossroads",
+      "type": "image",
+      "box": [
+        0,
+        -3.5,
+        100,
+        100
+      ],
+      "src": "assets/neon-crossroads.png",
+      "fit": "cover"
+    },
+    {
+      "id": "headline",
+      "type": "text",
+      "text": "شهر از تو می گوید...",
+      "box": [
+        4.5,
+        6.5,
+        91,
+        29
+      ],
+      "size": 21,
+      "weight": 900,
+      "color": "#FAF7F2",
+      "font": "bundled/Estedad.ttf",
+      "align": "center",
+      "dir": "rtl",
+      "line_height": 1.14
+    },
+    {
+      "id": "information-band",
+      "type": "rect",
+      "box": [
+        0,
+        77.5,
+        100,
+        22.5
+      ],
+      "color": "#0A1526"
+    },
+    {
+      "id": "information-rule",
+      "type": "rect",
+      "box": [
+        0,
+        77.5,
+        100,
+        0.24
+      ],
+      "color": "#364762"
+    },
+    {
+      "id": "agency-mark",
+      "type": "image",
+      "box": [
+        89.35,
+        80.4,
+        6.3,
+        12.6
+      ],
+      "src": "assets/kalam-shahr-mark.png",
+      "fit": "contain"
+    },
+    {
+      "id": "agency-category",
+      "type": "text",
+      "text": "آژانس تبلیغاتی",
+      "box": [
+        56.3,
+        80.95,
+        31.75,
+        9.6
+      ],
+      "size": 7.25,
+      "weight": 660,
+      "color": "#E1ECFC",
+      "font": "bundled/Estedad.ttf",
+      "align": "right",
+      "dir": "rtl",
+      "line_height": 1.12
+    },
+    {
+      "id": "agency-name",
+      "type": "text",
+      "text": "کلام شهر",
+      "box": [
+        38.75,
+        80.05,
+        26.8,
+        10.6
+      ],
+      "size": 8.05,
+      "weight": 840,
+      "color": "#F5F8FE",
+      "font": "bundled/Estedad.ttf",
+      "align": "right",
+      "dir": "rtl",
+      "line_height": 1.14
+    },
+    {
+      "id": "services",
+      "type": "text",
+      "text": "تبلیغاتی مجازی، چاپی، محیطی",
+      "box": [
+        48.5,
+        89.8,
+        39.55,
+        6.25
+      ],
+      "size": 5.3,
+      "weight": 590,
+      "color": "#BCD1E9",
+      "font": "bundled/Vazirmatn.ttf",
+      "align": "right",
+      "dir": "rtl",
+      "line_height": 1.14
+    },
+    {
+      "id": "contact-divider",
+      "type": "rect",
+      "box": [
+        37.5,
+        81.9,
+        0.1,
+        13.75
+      ],
+      "color": "#405068"
+    },
+    {
+      "id": "phone",
+      "type": "text",
+      "text": "051-91010836",
+      "box": [
+        4.5,
+        80.18,
+        31,
+        10.1
+      ],
+      "size": 7.85,
+      "weight": 800,
+      "color": "#F5F8FE",
+      "font": "bundled/Vazirmatn.ttf",
+      "align": "left",
+      "dir": "ltr",
+      "line_height": 1.14
+    },
+    {
+      "id": "website",
+      "type": "text",
+      "text": "kalam-shahr.ir",
+      "box": [
+        4.5,
+        89.75,
+        31,
+        6.4
+      ],
+      "size": 5.45,
+      "weight": 690,
+      "color": "#A8E7FF",
+      "font": "bundled/Vazirmatn.ttf",
+      "align": "left",
+      "dir": "ltr",
+      "line_height": 1.14
+    }
+  ]
+}

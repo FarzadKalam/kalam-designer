@@ -1,0 +1,129 @@
+[
+  {
+    "url": "https://tazesystem.ir/brand/taze-system-logo-f01.webp",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 6878,
+    "sha256": "0f126044172750b97436aa17bd3c0ae99dee0873435d431c0e0fea5a5b9f61ac"
+  },
+  {
+    "url": "https://tazesystem.ir/brand/taze-system-hero-f01.webp",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 36706,
+    "sha256": "aeb1b25100466c938ae198725c065801684d17869aa24e72d447c73d61c7c961"
+  },
+  {
+    "url": "https://tazesystem.ir/tazesystem_logo.png",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 288376,
+    "sha256": "28118abca090474dd56e0fbae3f6b4ddd717505d16e49ad11ae00d264f517881"
+  },
+  {
+    "url": "https://tazesystem.ir/logo.png",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 288376,
+    "sha256": "28118abca090474dd56e0fbae3f6b4ddd717505d16e49ad11ae00d264f517881"
+  },
+  {
+    "url": "https://tazesystem.ir/pwa-192.png",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 39953,
+    "sha256": "b51d45f115cf5a009818a9a55b829e33aaa70c51b33c59261a2ee88d7189a8d1"
+  },
+  {
+    "url": "https://tazesystem.ir/favicon.png",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 8331,
+    "sha256": "0b8372c50abebdc35f3bfedf1733727bdf770aa2a753ae5d60884350c853bacf"
+  },
+  {
+    "url": "https://tazesystem.ir/favicon.ico",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 16834,
+    "sha256": "c107ff3401798396801ac3a5a8cad84d4f3ae30c055ad9a20ff05356694d1501"
+  },
+  {
+    "url": "https://tazesystem.ir/favicon.svg",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 712,
+    "sha256": "0704186b814f5dd9775bb47e9cf3aeaa86cdc91c288e83b55e844bb58386c5f7"
+  },
+  {
+    "url": "https://tazesystem.ir/apple-touch-icon.png",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 35740,
+    "sha256": "13d0d9022e0f7fa30d7627e02a7d123693902523a2d638442059df91610106cd"
+  },
+  {
+    "url": "https://tazesystem.ir/pwa-192x192.png",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 39953,
+    "sha256": "b51d45f115cf5a009818a9a55b829e33aaa70c51b33c59261a2ee88d7189a8d1"
+  },
+  {
+    "url": "https://tazesystem.ir/pwa-512x512.png",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 239857,
+    "sha256": "6dcda1c0fab36451484b3490d4d66b8fdc932cbc6c67963da5424bcff61f7bad"
+  },
+  {
+    "url": "https://tazesystem.ir/maskable-512x512.png",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 215713,
+    "sha256": "4e329bff6cb6c0bc7cc504ab1c366d22a0415c2f60c47f8216302d1fe25efd3b"
+  },
+  {
+    "url": "https://tazesystem.ir/manifest.webmanifest",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 1245,
+    "sha256": "847186f76c558c61517ebd2b52f1432bcc4f0e43b550875bbd79fe09b2528128"
+  },
+  {
+    "url": "https://tazesystem.ir/index.html",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 1653
+  },
+  {
+    "url": "https://tazesystem.ir/sw.js",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 10712
+  },
+  {
+    "url": "https://tazesystem.ir/version.json",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 17506
+  },
+  {
+    "url": "https://kalam.tazesystem.ir/index.html",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 1653
+  },
+  {
+    "url": "https://kalam.tazesystem.ir/sw.js",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 10712
+  },
+  {
+    "url": "https://kalam.tazesystem.ir/version.json",
+    "status": 200,
+    "cache_control": "no-cache, no-store, must-revalidate",
+    "bytes": 17506
+  }
+]

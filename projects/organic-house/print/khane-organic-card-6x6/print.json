@@ -1,0 +1,11 @@
+{
+  "format": "business-card",
+  "process": "offset",
+  "trim_mm": [60, 60],
+  "bleed_mm": 3,
+  "safe_mm": 4,
+  "corner_radius_mm": 4,
+  "minimum_image_ppi": 300,
+  "pdf_scale": 1,
+  "icc": null
+}

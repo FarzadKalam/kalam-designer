@@ -1,0 +1,26 @@
+[
+  {
+    "case": "expanded",
+    "attribution_links": 2,
+    "errors": [],
+    "sidebar_footer_fixed": true
+  },
+  {
+    "case": "collapsed-dark",
+    "attribution_links": 2,
+    "errors": [],
+    "sidebar_footer_fixed": true
+  },
+  {
+    "case": "mobile-sidebar",
+    "attribution_links": 2,
+    "errors": [],
+    "sidebar_footer_fixed": true
+  },
+  {
+    "case": "mobile-account",
+    "attribution_links": 1,
+    "errors": [],
+    "sidebar_footer_fixed": false
+  }
+]

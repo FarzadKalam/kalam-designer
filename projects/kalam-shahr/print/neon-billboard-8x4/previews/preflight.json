@@ -1,0 +1,50 @@
+{
+  "trim_mm": [
+    8000,
+    4000
+  ],
+  "bleed_mm": 0,
+  "safe_mm": 150,
+  "pdf_scale": 10,
+  "images": [
+    {
+      "layer": "neon-city",
+      "source": "assets/neon-city.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "effective_ppi": 9.95
+    },
+    {
+      "layer": "brand-mark",
+      "source": "assets/kalam-shahr-mark.png",
+      "pixels": [
+        512,
+        512
+      ],
+      "effective_ppi": 12.04
+    }
+  ],
+  "errors": [],
+  "pdf": {
+    "trim_mm": [
+      8000.0,
+      4000.0
+    ],
+    "bleed_mm": [
+      8000.0,
+      4000.0
+    ],
+    "media_mm": [
+      8000.0,
+      4000.0
+    ],
+    "embedded_font_count": 4,
+    "raster_color_spaces": [
+      "/DeviceRGB",
+      "/DeviceRGB"
+    ]
+  },
+  "artifact": "artwork.pdf"
+}

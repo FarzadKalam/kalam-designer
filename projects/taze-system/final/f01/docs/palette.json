@@ -1,0 +1,38 @@
+{
+  "source": "https://tazesystem.ir",
+  "palette": "taze_rose",
+  "primary": {
+    "hex": "#F82377",
+    "rgb": [
+      248,
+      35,
+      119
+    ]
+  },
+  "secondary": {
+    "hex": "#8E1646",
+    "rgb": [
+      142,
+      22,
+      70
+    ]
+  },
+  "accent": {
+    "hex": "#FF5B91",
+    "rgb": [
+      255,
+      91,
+      145
+    ]
+  },
+  "ink": {
+    "hex": "#211923",
+    "rgb": [
+      33,
+      25,
+      35
+    ]
+  },
+  "white": "#FFFFFF",
+  "black": "#000000"
+}

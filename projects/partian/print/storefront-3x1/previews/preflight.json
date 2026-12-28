@@ -1,0 +1,40 @@
+{
+  "trim_mm": [
+    3000,
+    1000
+  ],
+  "bleed_mm": 0,
+  "safe_mm": 50,
+  "pdf_scale": 1,
+  "images": [
+    {
+      "layer": "equipment-photo",
+      "source": "assets/retail-fixtures.png",
+      "pixels": [
+        1448,
+        1086
+      ],
+      "effective_ppi": 27.58
+    }
+  ],
+  "errors": [],
+  "pdf": {
+    "trim_mm": [
+      3000.0,
+      1000.0
+    ],
+    "bleed_mm": [
+      3000.0,
+      1000.0
+    ],
+    "media_mm": [
+      3000.0,
+      1000.0
+    ],
+    "embedded_font_count": 4,
+    "raster_color_spaces": [
+      "/DeviceRGB"
+    ]
+  },
+  "artifact": "artwork.pdf"
+}

@@ -1,0 +1,158 @@
+{
+  "source": "D:\\logo-designer\\projects\\taze-system\\final\\f01-glossy-soft\\png\\taze-system-glossy-transparent.png",
+  "source_sha256": "d78d8e047c3ecf39914d78631e5f9228a5f741ebb2f3c9c5d68d337d7d73f5fb",
+  "exports": [
+    {
+      "file": "png\\taze-system-glossy-1024.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "png\\taze-system-glossy-1254.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "png\\taze-system-glossy-128.png",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "png\\taze-system-glossy-256.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "png\\taze-system-glossy-512.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "png\\taze-system-glossy-64.png",
+      "size": [
+        64,
+        64
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "previews\\asset-overview.png",
+      "size": [
+        1080,
+        540
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "web\\app-store-1024.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "web\\apple-touch-icon.png",
+      "size": [
+        180,
+        180
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "web\\favicon-16.png",
+      "size": [
+        16,
+        16
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "web\\favicon-32.png",
+      "size": [
+        32,
+        32
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "web\\favicon-48.png",
+      "size": [
+        48,
+        48
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "web\\favicon.ico",
+      "size": [
+        64,
+        64
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "web\\favicon.png",
+      "size": [
+        64,
+        64
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "web\\maskable-512x512.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "web\\pwa-192x192.png",
+      "size": [
+        192,
+        192
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "web\\pwa-512x512.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "web\\taze-system-hero-f01.webp",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "web\\taze-system-logo-f01.webp",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA"
+    }
+  ]
+}

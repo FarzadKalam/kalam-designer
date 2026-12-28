@@ -1,0 +1,98 @@
+{
+  "background": {
+    "type": "linear",
+    "angle": 105,
+    "stops": [[0, "#33080C"], [42, "#141014"], [100, "#101013"]]
+  },
+  "layers": [
+    {
+      "id": "image-panel",
+      "type": "polygon",
+      "box": [0, 0, 44, 83.5],
+      "points": [[0, 0], [100, 0], [88, 100], [0, 100]],
+      "color": "#97121A"
+    },
+    {
+      "id": "panel-rail",
+      "type": "polygon",
+      "box": [36.4, 0, 8.5, 83.5],
+      "points": [[84, 0], [100, 0], [25, 100], [9, 100]],
+      "color": "#F02F35"
+    },
+    {
+      "id": "photo-outline",
+      "type": "rect",
+      "box": [2.8, 7.1, 34.2, 69.1],
+      "fill": {
+        "type": "linear",
+        "angle": 145,
+        "stops": [[0, "#FF7066"], [66, "#6A0D14"], [100, "#1B1012"]]
+      }
+    },
+    {"id":"equipment","type":"image","box":[3.15,8.1,33.5,67],"src":"assets/store-fixtures.png","fit":"cover"},
+    {"id":"label-rule","type":"rect","box":[89,9,6,0.75],"color":"#FB3037"},
+    {
+      "id": "category",
+      "type": "text",
+      "box": [53,11.15,42,10],
+      "font": "local/ttf/IRANYekanXVFaNumVF.ttf",
+      "text": "تجهیزات فروشگاهی",
+      "size": 7.5,
+      "weight": 650,
+      "color": "#FFE6E2"
+    },
+    {
+      "id": "brand",
+      "type": "text",
+      "box": [43,22.5,52,37.4],
+      "font": "local/ttf/MorabbaVF.ttf",
+      "text": "پارتیان",
+      "size": 30,
+      "line_height": 1.13,
+      "weight": 900,
+      "color": "#FFF9F4",
+      "effects": [
+        {"type":"extrude","offset":[-2.8,3.0],"color":"#870F19","steps":9}
+      ]
+    },
+    {"id":"services-rule","type":"rect","box":[49,62.7,46,0.55],"color":"#753337"},
+    {
+      "id":"services",
+      "type":"text",
+      "box":[49,65.1,46,11.5],
+      "font":"local/ttf/IRANYekanXVFaNumVF.ttf",
+      "text":"قفسه  ·  رگال  ·  شلف",
+      "size":8.3,
+      "weight":800,
+      "color":"#FDEAE5"
+    },
+    {
+      "id": "footer",
+      "type": "rect",
+      "box": [0, 80.7, 100, 19.3],
+      "fill": {"type":"linear","angle":92,"stops":[[0,"#790E16"],[45,"#9A121B"],[100,"#BB1C25"]]}
+    },
+    {"id":"footer-line","type":"rect","box":[0,80.7,100,0.4],"color":"#FF6467"},
+    {
+      "id": "manager",
+      "type": "text",
+      "box": [3.15, 84.8, 32.8, 9.4],
+      "font": "local/ttf/IRANYekanXVFaNumVF.ttf",
+      "text": "مدیریت: نبی زاده",
+      "size": 5.9,
+      "weight": 650,
+      "color": "#FFF1EE",
+      "align": "left"
+    },
+    {
+      "id": "address",
+      "type": "text",
+      "box": [42, 83.65, 53, 10.9],
+      "font": "local/ttf/IRANYekanXVFaNumVF.ttf",
+      "text": "گلبهار، انتهای برونسی ۱۵",
+      "size": 7.5,
+      "weight": 800,
+      "color": "#FFF9F4"
+    }
+  ]
+}

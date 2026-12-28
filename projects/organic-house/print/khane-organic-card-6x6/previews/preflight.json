@@ -1,0 +1,61 @@
+{
+  "trim_mm": [
+    60,
+    60
+  ],
+  "bleed_mm": 3,
+  "safe_mm": 4,
+  "pdf_scale": 1,
+  "images": [
+    {
+      "layer": "wood",
+      "source": "assets/rustic-wood-planks.png",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "effective_ppi": 394.08
+    },
+    {
+      "layer": "spices",
+      "source": "assets/spice-l-cluster.png",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "effective_ppi": 408.96
+    }
+  ],
+  "typography": [
+    {
+      "layer": "shop-type",
+      "font": "MorabbaVF.ttf",
+      "align": "right",
+      "dir": "rtl",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 9.4,
+      "font_size_mm": 5.64,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    },
+    {
+      "layer": "shop-name",
+      "font": "MorabbaVF.ttf",
+      "align": "right",
+      "dir": "rtl",
+      "explicit_font": true,
+      "explicit_align": true,
+      "size_percent": 13.6,
+      "font_size_mm": 8.16,
+      "rotate": 0,
+      "skew_x": 0,
+      "mask": null,
+      "color_overlay": null
+    }
+  ],
+  "design_review": [],
+  "errors": []
+}

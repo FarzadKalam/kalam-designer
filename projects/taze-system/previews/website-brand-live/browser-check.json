@@ -1,0 +1,46 @@
+[
+  {
+    "width": 1440,
+    "documentWidth": 1440,
+    "logos": [
+      {
+        "src": "/brand/taze-system-logo-f01.webp",
+        "loaded": true,
+        "width": 44
+      },
+      {
+        "src": "/brand/taze-system-hero-f01.webp",
+        "loaded": true,
+        "width": 209
+      },
+      {
+        "src": "/brand/taze-system-logo-f01.webp",
+        "loaded": true,
+        "width": 40
+      }
+    ],
+    "favicon": "/favicon.png?v=f01"
+  },
+  {
+    "width": 390,
+    "documentWidth": 390,
+    "logos": [
+      {
+        "src": "/brand/taze-system-logo-f01.webp",
+        "loaded": true,
+        "width": 44
+      },
+      {
+        "src": "/brand/taze-system-hero-f01.webp",
+        "loaded": true,
+        "width": 147
+      },
+      {
+        "src": "/brand/taze-system-logo-f01.webp",
+        "loaded": true,
+        "width": 40
+      }
+    ],
+    "favicon": "/favicon.png?v=f01"
+  }
+]

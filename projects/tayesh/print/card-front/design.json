@@ -1,0 +1,143 @@
+{
+  "background": "#141210",
+  "layers": [
+    {
+      "id": "front-artwork",
+      "type": "image",
+      "src": "assets/front-art.jpg",
+      "box": [-5.56, -8.33, 111.12, 116.67],
+      "fit": "cover"
+    },
+    {
+      "id": "border-frame",
+      "type": "image",
+      "src": "assets/border-frame.svg",
+      "box": [2.2, 3.3, 95.6, 93.4],
+      "fit": "contain"
+    },
+    {
+      "id": "subtitle-line-left",
+      "type": "rect",
+      "box": [52.5, 43.2, 3.2, 0.35],
+      "color": "#E8DEC8"
+    },
+    {
+      "id": "subtitle",
+      "type": "text",
+      "text": "CAR AUDIO & ELECTRONICS",
+      "box": [56.0, 40.9, 34.0, 4.8],
+      "size": 2.65,
+      "color": "#E8DEC8",
+      "weight": 600,
+      "dir": "ltr",
+      "align": "center",
+      "font": "bundled/Estedad.ttf"
+    },
+    {
+      "id": "subtitle-line-right",
+      "type": "rect",
+      "box": [90.3, 43.2, 3.2, 0.35],
+      "color": "#E8DEC8"
+    },
+    {
+      "id": "icon-speaker",
+      "type": "image",
+      "src": "assets/icon-speaker.svg",
+      "box": [54.6, 49.5, 7.6, 11.4],
+      "fit": "contain"
+    },
+    {
+      "id": "label-speaker",
+      "type": "text",
+      "text": "Car Audio\n& Speaker",
+      "box": [53.2, 63.0, 10.4, 10.0],
+      "size": 2.2,
+      "line_height": 1.15,
+      "color": "#E8DEC8",
+      "weight": 500,
+      "dir": "ltr",
+      "align": "center",
+      "font": "bundled/Estedad.ttf"
+    },
+    {
+      "id": "icon-headlight",
+      "type": "image",
+      "src": "assets/icon-headlight.svg",
+      "box": [64.7, 49.5, 7.6, 11.4],
+      "fit": "contain"
+    },
+    {
+      "id": "label-headlight",
+      "type": "text",
+      "text": "Headlight\n& LED",
+      "box": [63.3, 63.0, 10.4, 10.0],
+      "size": 2.2,
+      "line_height": 1.15,
+      "color": "#E8DEC8",
+      "weight": 500,
+      "dir": "ltr",
+      "align": "center",
+      "font": "bundled/Estedad.ttf"
+    },
+    {
+      "id": "icon-battery",
+      "type": "image",
+      "src": "assets/icon-battery.svg",
+      "box": [74.8, 49.5, 7.6, 11.4],
+      "fit": "contain"
+    },
+    {
+      "id": "label-battery",
+      "type": "text",
+      "text": "Battery &\nAccessories",
+      "box": [73.4, 63.0, 10.4, 10.0],
+      "size": 2.2,
+      "line_height": 1.15,
+      "color": "#E8DEC8",
+      "weight": 500,
+      "dir": "ltr",
+      "align": "center",
+      "font": "bundled/Estedad.ttf"
+    },
+    {
+      "id": "icon-tools",
+      "type": "image",
+      "src": "assets/icon-tools.svg",
+      "box": [84.9, 49.5, 7.6, 11.4],
+      "fit": "contain"
+    },
+    {
+      "id": "label-tools",
+      "type": "text",
+      "text": "Car\nAccessories",
+      "box": [83.5, 63.0, 10.4, 10.0],
+      "size": 2.2,
+      "line_height": 1.15,
+      "color": "#E8DEC8",
+      "weight": 500,
+      "dir": "ltr",
+      "align": "center",
+      "font": "bundled/Estedad.ttf"
+    },
+    {
+      "id": "bottom-divider",
+      "type": "rect",
+      "box": [53.0, 79.0, 40.5, 0.3],
+      "color": "#8C8375"
+    },
+    {
+      "id": "bottom-phone-icon",
+      "type": "image",
+      "src": "assets/icon-phone.svg",
+      "box": [59.5, 82.0, 3.8, 5.7],
+      "fit": "contain"
+    },
+    {
+      "id": "bottom-pin-icon",
+      "type": "image",
+      "src": "assets/icon-pin.svg",
+      "box": [78.5, 82.0, 3.8, 5.7],
+      "fit": "contain"
+    }
+  ]
+}

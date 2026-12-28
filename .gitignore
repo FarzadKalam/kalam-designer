@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.printkit-local/
+.render-*/
+printkit/assets/fonts/local/

@@ -1,0 +1,79 @@
+{
+  "trim_mm": [
+    8000,
+    4000
+  ],
+  "bleed_mm": 0,
+  "safe_mm": 150,
+  "pdf_scale": 10,
+  "images": [],
+  "typography": [
+    {
+      "layer": "headline",
+      "font": "Estedad.ttf",
+      "align": "center",
+      "dir": "rtl",
+      "explicit_font": true,
+      "explicit_align": true
+    },
+    {
+      "layer": "agency-category",
+      "font": "Estedad.ttf",
+      "align": "left",
+      "dir": "rtl",
+      "explicit_font": true,
+      "explicit_align": true
+    },
+    {
+      "layer": "agency-name",
+      "font": "Estedad.ttf",
+      "align": "right",
+      "dir": "rtl",
+      "explicit_font": true,
+      "explicit_align": true
+    },
+    {
+      "layer": "services",
+      "font": "Vazirmatn.ttf",
+      "align": "right",
+      "dir": "rtl",
+      "explicit_font": true,
+      "explicit_align": true
+    },
+    {
+      "layer": "phone",
+      "font": "Vazirmatn.ttf",
+      "align": "left",
+      "dir": "ltr",
+      "explicit_font": true,
+      "explicit_align": true
+    },
+    {
+      "layer": "website",
+      "font": "Vazirmatn.ttf",
+      "align": "left",
+      "dir": "ltr",
+      "explicit_font": true,
+      "explicit_align": true
+    }
+  ],
+  "design_review": [],
+  "errors": [],
+  "pdf": {
+    "trim_mm": [
+      8000.0,
+      4000.0
+    ],
+    "bleed_mm": [
+      8000.0,
+      4000.0
+    ],
+    "media_mm": [
+      8000.0,
+      4000.0
+    ],
+    "embedded_font_count": 6,
+    "raster_color_spaces": []
+  },
+  "artifact": "artwork.pdf"
+}
